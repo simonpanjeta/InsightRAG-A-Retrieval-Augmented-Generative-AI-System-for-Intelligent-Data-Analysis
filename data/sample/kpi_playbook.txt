@@ -1,0 +1,29 @@
+INSIGHTRAG ENTERPRISE KPI PLAYBOOK & BENCHMARKS (FY 2025)
+
+1. Gross Margin Health
+- Formula: (Revenue - Cost) / Revenue * 100
+- Healthy Target: >= 65.0%
+- Watch Zone: 58.0% to 64.9%
+- Critical Risk: < 58.0% (requires immediate pricing or cloud-compute cost review)
+
+2. Customer Churn Thresholds (Quarterly)
+- Best-in-Class: <= 2.5%
+- Acceptable Target: <= 3.5%
+- Warning Zone: 3.6% to 5.0%
+- Critical Alert: > 5.0% (triggers executive retention review and onboarding audit)
+
+3. Net Promoter Score (NPS)
+- Strong Advocacy: >= 50
+- Healthy Target: >= 45
+- At-Risk: < 35 (correlates with elevated renewal attrition within 1-2 quarters)
+
+4. Marketing Efficiency Ratio (MER)
+- Formula: Revenue / Marketing Spend
+- High Efficiency: >= 7.0x
+- Healthy Target: >= 5.0x
+- Sub-optimal: < 4.5x (indicates rising customer acquisition cost or stalled pipeline conversion)
+
+5. Strategic Priorities for FY 2026
+- Prioritize retention stabilization in Europe Enterprise and North America SMB.
+- Scale APAC AI Copilot partner-led go-to-market motion.
+- Maintain overall portfolio gross margin above 67%.
