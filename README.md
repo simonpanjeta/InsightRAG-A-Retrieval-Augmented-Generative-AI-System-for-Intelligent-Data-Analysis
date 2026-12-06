@@ -1,4 +1,5 @@
 # InsightRAG: A Retrieval-Augmented Generative AI System for Intelligent Data Analysis
+**Live Demo:** [Launch InsightRAG Web App](https://4nxyxcrrezra7rb8hdtmvn.streamlit.app/)
 
 **InsightRAG** is an end-to-end Retrieval-Augmented Generative AI (RAG) application that unifies **structured tabular data analysis** (CSV, JSON) with **unstructured document intelligence** (PDF, Markdown, TXT).
 
